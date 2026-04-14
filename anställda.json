@@ -1,0 +1,162 @@
+[
+  {
+    "typ": "Programmerare",
+    "namn": "Alice Lindqvist",
+    "avdelning": "Backend",
+    "personnummer": 9501152345,
+    "lon": 48000,
+    "programSprak": "Java"
+  },
+  {
+    "typ": "Programmerare",
+    "namn": "Björn Karlsson",
+    "avdelning": "Backend",
+    "personnummer": 9203087654,
+    "lon": 52000,
+    "programSprak": "Python"
+  },
+  {
+    "typ": "Programmerare",
+    "namn": "Camilla Eriksson",
+    "avdelning": "Frontend",
+    "personnummer": 9807241234,
+    "lon": 45000,
+    "programSprak": "JavaScript"
+  },
+  {
+    "typ": "Programmerare",
+    "namn": "David Nilsson",
+    "avdelning": "Backend",
+    "personnummer": 9104163456,
+    "lon": 55000,
+    "programSprak": "Java"
+  },
+  {
+    "typ": "Programmerare",
+    "namn": "Elin Johansson",
+    "avdelning": "Frontend",
+    "personnummer": 9612095678,
+    "lon": 43000,
+    "programSprak": "JavaScript"
+  },
+  {
+    "typ": "Projektledare",
+    "namn": "Fredrik Bergström",
+    "avdelning": "Management",
+    "personnummer": 8805147890,
+    "lon": 62000,
+    "antalProjekt": 4
+  },
+  {
+    "typ": "Programmerare",
+    "namn": "Gustav Andersson",
+    "avdelning": "Backend",
+    "personnummer": 9309198901,
+    "lon": 50000,
+    "programSprak": "C++"
+  },
+  {
+    "typ": "Programmerare",
+    "namn": "Hanna Pettersson",
+    "avdelning": "Frontend",
+    "personnummer": 9706124321,
+    "lon": 46000,
+    "programSprak": "TypeScript"
+  },
+  {
+    "typ": "Programmerare",
+    "namn": "Ivan Magnusson",
+    "avdelning": "DevOps",
+    "personnummer": 9001235432,
+    "lon": 53000,
+    "programSprak": "Python"
+  },
+  {
+    "typ": "Projektledare",
+    "namn": "Julia Svensson",
+    "avdelning": "Management",
+    "personnummer": 8712086543,
+    "lon": 65000,
+    "antalProjekt": 6
+  },
+  {
+    "typ": "Programmerare",
+    "namn": "Karl Gustafsson",
+    "avdelning": "Backend",
+    "personnummer": 9408147654,
+    "lon": 49000,
+    "programSprak": "Java"
+  },
+  {
+    "typ": "Programmerare",
+    "namn": "Lena Olofsson",
+    "avdelning": "Frontend",
+    "personnummer": 9511198765,
+    "lon": 44000,
+    "programSprak": "JavaScript"
+  },
+  {
+    "typ": "Projektledare",
+    "namn": "Marcus Persson",
+    "avdelning": "Management",
+    "personnummer": 8903209876,
+    "lon": 68000,
+    "antalProjekt": 8
+  },
+  {
+    "typ": "Programmerare",
+    "namn": "Nina Larsson",
+    "avdelning": "DevOps",
+    "personnummer": 9206141098,
+    "lon": 51000,
+    "programSprak": "Go"
+  },
+  {
+    "typ": "Programmerare",
+    "namn": "Oskar Lindgren",
+    "avdelning": "Backend",
+    "personnummer": 9312072109,
+    "lon": 47000,
+    "programSprak": "C++"
+  },
+  {
+    "typ": "Projektledare",
+    "namn": "Petra Holmqvist",
+    "avdelning": "Management",
+    "personnummer": 8601183210,
+    "lon": 70000,
+    "antalProjekt": 5
+  },
+  {
+    "typ": "Programmerare",
+    "namn": "Rickard Blomqvist",
+    "avdelning": "Backend",
+    "personnummer": 9607294321,
+    "lon": 58000,
+    "programSprak": "Java"
+  },
+  {
+    "typ": "Programmerare",
+    "namn": "Sara Ekström",
+    "avdelning": "Frontend",
+    "personnummer": 9104085432,
+    "lon": 42000,
+    "programSprak": "TypeScript"
+  },
+  {
+    "typ": "Programmerare",
+    "namn": "Thomas Hedlund",
+    "avdelning": "DevOps",
+    "personnummer": 9809226543,
+    "lon": 56000,
+    "programSprak": "Python"
+  },
+  {
+    "typ": "Projektledare",
+    "namn": "Ulrika Sandström",
+    "avdelning": "Management",
+    "personnummer": 8510177654,
+    "lon": 63000,
+    "antalProjekt": 3
+  }
+]
